@@ -1,0 +1,63 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# UE5 specific
+.vsconfig
+*.code-workspace
+
+# ML/AI Model Files (large binaries)
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Dataset files
+ML/datasets/raw/
+ML/datasets/processed/
+*.wav
+*.mp3
+*.flac
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Project specific
+Content/Models/*.onnx
+ML/models/checkpoints/
+ML/outputs/
+logs/
