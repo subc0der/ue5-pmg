@@ -89,4 +89,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-**Note:** This changelog will be updated as the project develops. Check the [Releases](https://github.com/yourusername/ue5-pmg/releases) page for downloadable versions.
+**Note:** This changelog will be updated as the project develops. Check the [Releases](https://github.com/subc0der/ue5-pmg/releases) page for downloadable versions.

@@ -6,7 +6,11 @@
       "Bash(mkdir -p .github/ISSUE_TEMPLATE)",
       "Bash(git add .)",
       "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: UE5-PMG project setup\n\n- Add complete folder structure for plugin\n- Add GitHub workflow automation\n- Add issue templates for bug reports and feature requests  \n- Add MIT license\n- Add comprehensive .gitignore for UE5/Python/ML\n- Add project documentation (README, PRD, TDD, CHANGELOG)\nEOF\n)\")",
-      "Bash(rm -f nul)"
+      "Bash(rm -f nul)",
+      "Bash(gh repo create ue5-pmg --public --description \"AI-powered Procedural Music Generator plugin for Unreal Engine 5 - Generate royalty-free adaptive music in real-time\" --source=. --remote=origin --push)",
+      "Bash(gh repo edit --add-topic unreal-engine-5,music-generation,ai-music,procedural-audio,game-development,ue5-plugin,machine-learning,onnx,metasounds)",
+      "Bash(git commit -m \"Update username placeholders to subc0der and add personal folder to gitignore\")",
+      "Bash(git push)"
     ],
     "deny": [],
     "ask": []

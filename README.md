@@ -1,6 +1,6 @@
 # UE5-PMG: Procedural Music Generator for Unreal Engine 5
 
-[![License](https://img.shields.io/github/license/yourusername/ue5-pmg)](LICENSE)
+[![License](https://img.shields.io/github/license/subc0der/ue5-pmg)](LICENSE)
 [![UE5](https://img.shields.io/badge/UE5-5.3%2B-blue)](https://www.unrealengine.com/)
 [![Marketplace](https://img.shields.io/badge/Fab-Marketplace-green)](https://www.fab.com/)
 
@@ -26,7 +26,7 @@ AI-powered procedural music generation directly in Unreal Engine 5. Generate roy
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/ue5-pmg.git
+git clone https://github.com/subc0der/ue5-pmg.git
 ```
 
 2. Copy to your project's Plugins folder:
@@ -85,6 +85,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- [Documentation](https://github.com/yourusername/ue5-pmg/wiki)
-- [Issues](https://github.com/yourusername/ue5-pmg/issues)
-- [Discussions](https://github.com/yourusername/ue5-pmg/discussions)
+- [Documentation](https://github.com/subc0der/ue5-pmg/wiki)
+- [Issues](https://github.com/subc0der/ue5-pmg/issues)
+- [Discussions](https://github.com/subc0der/ue5-pmg/discussions)
